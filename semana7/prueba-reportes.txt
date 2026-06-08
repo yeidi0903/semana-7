@@ -1,0 +1,1 @@
+Al consultar la ruta GET /reportes, el servidor devuelve la lista de reportes almacenados en el array reportes. Cada vez que se registra un nuevo reporte mediante la ruta POST /reportes, este se agrega a la lista. Al realizar la consulta GET, se pueden visualizar todos los reportes registrados mientras el servidor permanece en ejecución.
